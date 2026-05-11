@@ -1,0 +1,9 @@
+Percentage:
+Percentage means per hundred.
+
+Profit and Loss:
+Profit = Selling Price - Cost Price
+Loss = Cost Price - Selling Price
+
+Time and Work:
+Work = Rate × Time
